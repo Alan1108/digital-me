@@ -28,19 +28,19 @@ test("only the admin GitHub account can change links", async () => {
   const insert = "insert into public.links (section, title_en, title_es, url) values ('social','x','x','https://x.test')";
 
   await as("anon", "");
-  assert.equal(await count(), 14);
+  assert.equal(await count(), 13);
   await assert.rejects(db.query(insert), /permission denied/);
   await assert.rejects(db.query("delete from public.links"), /permission denied/);
 
   await as("authenticated", OTHER);
-  assert.equal(await count(), 14);
+  assert.equal(await count(), 13);
   await assert.rejects(db.query(insert), /row-level security/);
   assert.equal((await db.query("update public.links set title_en = 'hacked'")).affectedRows, 0);
   assert.equal((await db.query("delete from public.links")).affectedRows, 0);
 
   await as("authenticated", ADMIN);
-  assert.equal(await count(), 15);
+  assert.equal(await count(), 14);
   await db.query(insert);
-  assert.equal(await count(), 16);
+  assert.equal(await count(), 15);
   await assert.rejects(db.query("update public.links set url = 'javascript:alert(1)'"), /check constraint/);
 });

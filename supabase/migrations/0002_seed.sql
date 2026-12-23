@@ -12,5 +12,4 @@ insert into public.links (section, title_en, title_es, note_en, note_es, url, po
   ('social', 'Instagram', 'Instagram', '@alanibm', '@alanibm', 'https://instagram.com/alanibm', 10),
   ('social', 'Medium', 'Medium', '@alan.ibm', '@alan.ibm', 'https://medium.com/@alan.ibm', 11),
   ('contact', 'Portfolio', 'Portafolio', 'aibm.dev', 'aibm.dev', 'https://aibm.dev', 12),
-  ('contact', 'Resume', 'Currículum', 'PDF on Google Drive', 'PDF en Google Drive', 'https://drive.google.com/file/d/1NMNRnggZZaHR4tb9-Vyi0SeqdyYP96MV/view?usp=drive_link', 13),
-  ('contact', 'Email me', 'Escríbeme', '', '', 'mailto:alan.ibm1108@gmail.com', 14);
+  ('contact', 'Email me', 'Escríbeme', '', '', 'mailto:alan.ibm1108@gmail.com', 13);
