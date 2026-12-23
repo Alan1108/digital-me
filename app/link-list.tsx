@@ -69,7 +69,7 @@ export default function LinkList({ links }: { links: Link[] }) {
             <h2>{t[section]}</h2>
             <ul>
               {items.map((l) => (
-                <li key={l.id}>
+                <li key={l.url}>
                   <a
                     className="card"
                     href={l.url}
