@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { IBM_Plex_Mono, JetBrains_Mono } from "next/font/google";
+import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
 
-const heading = JetBrains_Mono({ subsets: ["latin"], variable: "--font-heading" });
-const body = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-body" });
+const heading = Fraunces({ subsets: ["latin"], variable: "--font-heading" });
+const body = Inter({ subsets: ["latin"], variable: "--font-body" });
 
 const title = "Alan Bermudez | Links";
 const description = "Projects, social profiles and contact. Proyectos, redes y contacto.";
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: { title, description, url: "/", images: ["/profile.jpg"] },
   twitter: { card: "summary", title, description, images: ["/profile.jpg"], creator: "@alanibm" },
 };
-export const viewport: Viewport = { themeColor: "#0a0a0a" };
+export const viewport: Viewport = { themeColor: "#1D356D" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
