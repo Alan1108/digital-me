@@ -1,0 +1,17 @@
+[
+  {"section":"projects","title_en":"Not At Home: Travel Passport","title_es":"Not At Home: Travel Passport","note_en":"My iOS app: a travel passport on your phone","note_es":"Mi app para iOS: un pasaporte de viajes en tu teléfono","url":"https://apps.apple.com/app/id6849934158"},
+  {"section":"projects","title_en":"Notara","title_es":"Notara","note_en":"","note_es":"","url":"https://notaraapp.com"},
+  {"section":"projects","title_en":"DentalCapi","title_es":"DentalCapi","note_en":"","note_es":"","url":"https://dentalcapi.com"},
+  {"section":"projects","title_en":"Adviento","title_es":"Adviento","note_en":"","note_es":"","url":"https://adviento.aibm.dev"},
+  {"section":"projects","title_en":"Salva o Condena","title_es":"Salva o Condena","note_en":"","note_es":"","url":"https://salva-o-condena.vercel.app/"},
+  {"section":"projects","title_en":"Audio Controller for Mac","title_es":"Audio Controller para Mac","note_en":"Open source on GitHub","note_es":"Código abierto en GitHub","url":"https://github.com/Alan1108/audio-controller-mac"},
+  {"section":"social","title_en":"GitHub","title_es":"GitHub","note_en":"@Alan1108","note_es":"@Alan1108","url":"https://github.com/Alan1108"},
+  {"section":"social","title_en":"LinkedIn","title_es":"LinkedIn","note_en":"in/alanibm","note_es":"in/alanibm","url":"https://linkedin.com/in/alanibm"},
+  {"section":"social","title_en":"X","title_es":"X","note_en":"@alanibm","note_es":"@alanibm","url":"https://twitter.com/alanibm"},
+  {"section":"social","title_en":"Instagram","title_es":"Instagram","note_en":"@aibm.dev","note_es":"@aibm.dev","url":"https://instagram.com/aibm.dev"},
+  {"section":"social","title_en":"Instagram","title_es":"Instagram","note_en":"@alanibm","note_es":"@alanibm","url":"https://instagram.com/alanibm"},
+  {"section":"social","title_en":"Medium","title_es":"Medium","note_en":"@alan.ibm","note_es":"@alan.ibm","url":"https://medium.com/@alan.ibm"},
+  {"section":"contact","title_en":"Portfolio","title_es":"Portafolio","note_en":"aibm.dev","note_es":"aibm.dev","url":"https://aibm.dev"},
+  {"section":"contact","title_en":"Resume","title_es":"Currículum","note_en":"PDF on Google Drive","note_es":"PDF en Google Drive","url":"https://drive.google.com/file/d/1NMNRnggZZaHR4tb9-Vyi0SeqdyYP96MV/view?usp=drive_link"},
+  {"section":"contact","title_en":"Email me","title_es":"Escríbeme","note_en":"","note_es":"","url":"mailto:alan.ibm1108@gmail.com"}
+]
