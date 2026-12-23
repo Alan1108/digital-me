@@ -95,7 +95,8 @@ export default function LinkList({ links }: { links: Link[] }) {
   return (
     <main className="page">
       <div className="top">
-        <span className="brand"><i aria-hidden="true" />aibm.dev</span>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/aibm-logo.svg" alt="aibm.dev" className="brand" />
         <div className="lang" role="group" aria-label="Language / Idioma">
           {(["es", "en"] as const).map((l) => (
             <button key={l} type="button" aria-pressed={lang === l} onClick={() => setLang(l)}>

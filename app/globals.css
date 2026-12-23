@@ -18,8 +18,7 @@ h1, .featured strong, .player strong { font-family: var(--font-heading), serif; 
 .stack { display: grid; gap: .625rem; align-content: start; min-width: 0; }
 
 .top { display: flex; justify-content: space-between; align-items: center; }
-.brand { display: flex; align-items: center; gap: .45rem; font-weight: 700; font-size: 1.05rem; }
-.brand i { width: 18px; height: 18px; background: var(--raspberry); border-radius: 50% 50% 50% 4px; border: 4px double var(--white); }
+.brand { height: 2rem; width: auto; }
 .lang { display: flex; background: var(--glass); border: 1px solid var(--edge); border-radius: 99px; padding: 3px; box-shadow: var(--shadow); }
 .lang button { font: 600 .75rem var(--font-body), sans-serif; color: var(--blush); background: none; border: 0;
   border-radius: 99px; padding: .35rem .65rem; cursor: pointer; }
